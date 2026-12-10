@@ -23,6 +23,10 @@ local snacks = {
             },
         },
         lazygit = {},
+        terminal = {
+            shell = vim.fn.has 'win32' == 1 and 'pwsh -NoLogo' or vim.o.shell,
+            win = { style = 'terminal' },
+        },
         notifier = {
             style = 'compact',
             top_down = false,
@@ -73,6 +77,14 @@ local snacks = {
         image = {},
     },
     keys = {
+        {
+            '<C-\\>',
+            function()
+                Snacks.terminal.toggle()
+            end,
+            desc = 'Toggle Terminal',
+            mode = { 'n', 't' },
+        },
         {
             '<leader><leader>',
             function()
