@@ -15,6 +15,7 @@ local vue_plugin = {
 -- }
 
 local vtsls = {
+    filetypes = { 'typescript', 'javascript', 'javascriptreact', 'typescriptreact', 'vue' },
     settings = {
         vtsls = {
             tsserver = {
