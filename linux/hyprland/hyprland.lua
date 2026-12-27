@@ -303,7 +303,7 @@ local action = {
 }
 
 local directions = {
-    H = "left", J = "down", K = "up", L = "right",
+    -- H = "left", J = "down", K = "up", L = "right",
     left = "left", down = "down", up = "up", right = "right",
 }
 
