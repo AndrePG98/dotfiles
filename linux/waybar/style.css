@@ -1,0 +1,77 @@
+/* Nord */
+@define-color bg #2e3440;
+@define-color fg #d8dee9;
+@define-color accent #88c0d0;
+
+* {
+    border: none;
+    min-height: 0;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 15px;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+window#waybar > box {
+    background: @bg;
+    color: @fg;
+    border: 2px solid alpha(@fg, 0.15);
+    border-radius: 8px;
+}
+
+.modules-left  { margin-left: 4px; }
+.modules-right { margin-right: 4px; }
+
+#workspaces button {
+    min-width: 14px;
+    margin: 4px 2px;
+    padding: 0 4px;
+    border-radius: 4px;
+    background: alpha(@fg, 0.12);
+    color: @fg;
+    transition: all 0.15s ease-in-out;
+}
+
+#workspaces button.empty {
+    opacity: 0.4;
+}
+
+#workspaces button.active {
+    min-width: 28px;
+    background: @accent;
+    color: @bg;
+    opacity: 1;
+}
+
+#workspaces button:hover {
+    background: alpha(@accent, 0.4);
+    box-shadow: none;
+}
+
+#clock {
+    font-weight: bold;
+}
+
+#mpris, #tray, #bluetooth, #network, #pulseaudio, #cpu, #memory {
+    padding: 0 8px;
+}
+
+#mpris {
+    color: @accent;
+}
+
+#pulseaudio.muted, #network.disconnected {
+    color: #bf616a;
+}
+
+tooltip {
+    background: @bg;
+    border: 1px solid alpha(@fg, 0.3);
+    border-radius: 8px;
+}
+
+tooltip label {
+    color: @fg;
+}

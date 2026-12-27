@@ -1,0 +1,35 @@
+[global]
+    monitor = DP-1
+    follow = none
+    origin = top-right
+    offset = (12, 12)
+    width = 460
+    height = (0, 240)
+    gap_size = 8
+    padding = 20
+    horizontal_padding = 22
+    frame_width = 1
+    corner_radius = 12
+    font = JetBrainsMono Nerd Font 14
+    markup = full
+    format = "<b><span foreground='#88c0d0'>%s</span></b>\n%b"
+    icon_position = left
+    max_icon_size = 56
+
+[urgency_low]
+    background = "#2e3440"
+    foreground = "#d8dee9"
+    frame_color = "#3b4252"
+    timeout = 4
+
+[urgency_normal]
+    background = "#2e3440"
+    foreground = "#eceff4"
+    frame_color = "#4c566a"
+    timeout = 6
+
+[urgency_critical]
+    background = "#2e3440"
+    foreground = "#eceff4"
+    frame_color = "#bf616a"
+    timeout = 0

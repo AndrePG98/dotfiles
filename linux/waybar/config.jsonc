@@ -1,0 +1,62 @@
+{
+    "output": "DP-1",
+  "layer": "top",
+  "position": "top",
+  "height": 38,
+  "width": 1050,
+  "margin-top": 4,
+  "spacing": 0,
+  "reload_style_on_change": true,
+
+  "modules-left": ["hyprland/workspaces", "mpris"],
+  "modules-center": ["clock"],
+  "modules-right": ["tray", "bluetooth", "network", "pulseaudio", "cpu", "memory"],
+
+  "hyprland/workspaces": {
+    "format": "{id}",
+    "all-outputs": true
+  },
+  "mpris": {
+    "format": "\uf001  {title}",
+    "format-paused": "\uf04c  {title}",
+    "max-length": 25
+  },
+  "clock": {
+    "format": "{:%a %d %b   %H:%M}",
+    "tooltip-format": "<tt>{calendar}</tt>"
+  },
+  "tray": { "icon-size": 16, "spacing": 10 },
+  "bluetooth": {
+    "format": "\uf293",
+    "format-connected": "\uf293 {num_connections}",
+    "format-disabled": "\uf293 off",
+    "format-off": "\uf293 off",
+    "on-click": "blueman-manager"
+  },
+  "network": {
+    "format-wifi": "\uf1eb  {essid}",
+    "format-ethernet": "\uf0e8  wired",
+    "format-disconnected": "offline",
+    "max-length": 16,
+    "tooltip-format": "{ifname}  down {bandwidthDownBytes}  up {bandwidthUpBytes}",
+    "on-click": "kitty -e nmtui"
+  },
+  "pulseaudio": {
+    "format": "\uf028  {volume}%",
+    "format-muted": "\uf026  muted",
+    "scroll-step": 5,
+    "on-click": "pavucontrol",
+    "on-click-right": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+  },
+  "cpu": {
+    "interval": 3,
+    "format": "\uf2db  {usage}%",
+    "on-click": "kitty -e btop"
+  },
+  "memory": {
+    "interval": 3,
+    "format": "\udb80\udf5b  {percentage}%",
+    "tooltip-format": "{used:0.1f}GB / {total:0.1f}GB",
+    "on-click": "kitty -e btop"
+  }
+}
